@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 2
+names: ['car', 'person']
+
+roboflow:
+  workspace: prabhat-kumar-banerjee
+  project: thermal-lvqex-j3axr
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/prabhat-kumar-banerjee/thermal-lvqex-j3axr/dataset/1
