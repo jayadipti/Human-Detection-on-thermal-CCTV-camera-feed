@@ -1,8 +1,8 @@
-# Thermal Human Detection using YOLOv8
+**Thermal Human Detection using YOLOv8**
 
 This project detects humans in thermal CCTV videos using a YOLOv8 model, optimized for real-time usage and intended for integration into Hand-Held Thermal Imaging (HHTI) systems.
 
-## 📁 Project Structure
+**Project Structure**
 thermal-human-detection/
 ├── input_video/           # Thermal video to test
 ├── output_video/          # Annotated output video
